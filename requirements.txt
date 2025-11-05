@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+databases
+bcrypt
+pydantic
+psutil
+python-multipart
+streamlit
+requests
